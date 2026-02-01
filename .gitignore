@@ -1,0 +1,24 @@
+# Node
+node_modules
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+
+# Build outputs
+dist
+build
+
+# Environment files (IMPORTANT)
+.env
+.env.*
+env/
+
+# Logs
+logs
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode
+.idea

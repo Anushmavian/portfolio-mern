@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Global base styles */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: #020617; /* slate-950 (near black) */
+  color: #f8fafc;           /* slate-50 (soft white) */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+
